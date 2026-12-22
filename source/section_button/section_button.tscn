@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dk8yv8pg1vdu"]
+
+[ext_resource type="Script" uid="uid://cnnis60xkw28x" path="res://section_button/section_button.gd" id="1_vrdk6"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_j6dmo"]
+resource_local_to_scene = false
+
+[node name="SectionButton" type="Button" unique_id=1529602509]
+custom_minimum_size = Vector2(100, 0)
+theme_override_font_sizes/font_size = 65
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_j6dmo")
+text = "🏨"
+script = ExtResource("1_vrdk6")

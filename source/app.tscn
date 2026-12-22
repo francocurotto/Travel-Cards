@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://b7gtb5p8tkiwk"]
+
+[ext_resource type="PackedScene" uid="uid://dk8yv8pg1vdu" path="res://section_button/section_button.tscn" id="1_j6dmo"]
+[ext_resource type="PackedScene" uid="uid://m2a2jmofdxty" path="res://card_grid/card_panel.tscn" id="1_qbwvd"]
+
+[node name="App" type="Control" unique_id=1859153685]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Column" type="VBoxContainer" parent="." unique_id=1424835406]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Tabs" type="TabContainer" parent="Column" unique_id=1284685275]
+layout_mode = 2
+size_flags_vertical = 3
+current_tab = 0
+tabs_visible = false
+
+[node name="Places" parent="Column/Tabs" unique_id=1383660584 instance=ExtResource("1_qbwvd")]
+layout_mode = 2
+button_string = "🏨🏥🏦🏪🏤🏢🏬🏩⛪🏛️🏟️⛰️🏖️🏞️"
+metadata/_tab_index = 0
+
+[node name="SectionPanel" type="PanelContainer" parent="Column" unique_id=148439896]
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Column/SectionPanel" unique_id=13212769]
+layout_mode = 2
+alignment = 1
+
+[node name="Places" parent="Column/SectionPanel/Row" unique_id=1529602509 instance=ExtResource("1_j6dmo")]
+layout_mode = 2
+button_pressed = true
+
+[node name="Transports" parent="Column/SectionPanel/Row" unique_id=1132138553 instance=ExtResource("1_j6dmo")]
+layout_mode = 2
+text = "🚕"
+section = "🚕"
+
+[node name="Food" parent="Column/SectionPanel/Row" unique_id=1200529193 instance=ExtResource("1_j6dmo")]
+layout_mode = 2
+text = "🍖"
+section = "🍖"
+
+[node name="Objects" parent="Column/SectionPanel/Row" unique_id=1508467942 instance=ExtResource("1_j6dmo")]
+layout_mode = 2
+text = "👕"
+section = "👕"
